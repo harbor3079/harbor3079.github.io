@@ -1,0 +1,752 @@
+<!doctype html>
+<html lang="zh-CN">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>萝卜黄9.1cc · 品牌官网 | 萝卜黄9.1cc 内容与生活灵感</title>
+<meta name="description" content="萝卜黄9.1cc 品牌官方网站，聚焦萝卜黄9.1cc 的内容策划、生活方式与灵感分享，提供权威介绍、精选专题与用户互动体验。">
+<meta name="keywords" content="萝卜黄9.1cc">
+<link rel="preconnect" href="https://images.unsplash.com">
+<style>
+:root{
+  --brand:#2f6b4f;
+  --brand-2:#57a37a;
+  --brand-soft:#e6f2ea;
+  --accent:#d98c3f;
+  --ink:#1d2a24;
+  --ink-2:#4a5a52;
+  --line:#d8e4dd;
+  --bg:#f6faf7;
+  --card:#ffffff;
+  --radius:16px;
+  --shadow:0 8px 26px rgba(28,60,44,.10);
+}
+*{box-sizing:border-box}
+html{scroll-behavior:smooth}
+body{
+  margin:0;
+  font-family:"PingFang SC","Hiragino Sans GB","Microsoft YaHei",system-ui,sans-serif;
+  color:var(--ink);
+  background:var(--bg);
+  line-height:1.75;
+  font-size:16px;
+}
+img{max-width:100%;height:auto;display:block}
+a{color:var(--brand);text-decoration:none}
+a:hover,a:focus{color:var(--accent);outline:none}
+h1,h2,h3{line-height:1.3;margin:0 0 .6em}
+h1{font-size:clamp(1.7rem,4.2vw,2.9rem)}
+h2{font-size:clamp(1.35rem,2.6vw,2rem)}
+h3{font-size:clamp(1.05rem,1.8vw,1.3rem)}
+p{margin:0 0 1em}
+.container{width:min(1160px,92vw);margin:0 auto}
+.section{padding:clamp(2.4rem,5vw,4.5rem) 0}
+.eyebrow{
+  display:inline-block;letter-spacing:.2em;font-size:.78rem;font-weight:700;
+  color:var(--brand);text-transform:uppercase;margin-bottom:.6rem;
+  background:var(--brand-soft);padding:.25rem .7rem;border-radius:999px;
+}
+.lead{color:var(--ink-2);font-size:1.05rem;max-width:62ch}
+
+/* header */
+.site-header{
+  position:sticky;top:0;z-index:50;background:rgba(246,250,247,.94);
+  backdrop-filter:blur(10px);border-bottom:1px solid var(--line);
+}
+.nav-wrap{display:flex;align-items:center;justify-content:space-between;gap:1rem;padding:.7rem 0}
+.brand{display:flex;align-items:center;gap:.6rem;font-weight:800;font-size:1.08rem;color:var(--ink)}
+.brand:hover{color:var(--ink)}
+.brand .logo{
+  width:38px;height:38px;border-radius:11px;flex:0 0 auto;
+  background:linear-gradient(135deg,var(--brand),var(--brand-2));
+  display:grid;place-items:center;color:#fff;font-size:.85rem;letter-spacing:.02em;
+}
+.nav-list{display:flex;align-items:center;gap:1.4rem;list-style:none;margin:0;padding:0}
+.nav-list a{font-weight:600;color:var(--ink-2);font-size:.95rem;padding:.3rem 0;border-bottom:2px solid transparent;transition:color .2s,border-color .2s}
+.nav-list a:hover,.nav-list a:focus{color:var(--brand);border-color:var(--brand)}
+.nav-toggle{
+  display:none;background:#fff;border:1px solid var(--line);border-radius:10px;
+  width:44px;height:44px;font-size:1.25rem;color:var(--ink);cursor:pointer;
+}
+.nav-toggle:focus{outline:2px solid var(--brand-2);outline-offset:2px}
+
+/* hero */
+.hero{
+  background:
+    radial-gradient(1100px 420px at 85% -10%,rgba(87,163,122,.30),transparent 65%),
+    radial-gradient(800px 380px at 0% 110%,rgba(217,140,63,.16),transparent 60%),
+    var(--bg);
+  padding:clamp(2.6rem,6vw,5rem) 0 clamp(2rem,4vw,3.4rem);
+  border-bottom:1px solid var(--line);
+}
+.hero-grid{display:grid;grid-template-columns:1.15fr .85fr;gap:clamp(1.4rem,4vw,3.4rem);align-items:center}
+.hero h1{margin-bottom:.5rem}
+.hero .lead{margin-bottom:1.4rem}
+.hero-tags{display:flex;flex-wrap:wrap;gap:.5rem;margin-bottom:1.5rem}
+.tag{
+  font-size:.83rem;background:#fff;border:1px solid var(--line);border-radius:999px;
+  padding:.28rem .8rem;color:var(--ink-2);
+}
+.btn-row{display:flex;flex-wrap:wrap;gap:.8rem}
+.btn{
+  display:inline-flex;align-items:center;gap:.5rem;padding:.72rem 1.35rem;border-radius:999px;
+  font-weight:700;font-size:.95rem;border:1px solid transparent;cursor:pointer;
+  transition:transform .18s,box-shadow .18s,background .18s,color .18s;
+}
+.btn-primary{background:var(--brand);color:#fff;box-shadow:0 6px 18px rgba(47,107,79,.28)}
+.btn-primary:hover,.btn-primary:focus{background:#25583f;color:#fff;transform:translateY(-2px)}
+.btn-ghost{background:#fff;color:var(--brand);border-color:var(--line)}
+.btn-ghost:hover,.btn-ghost:focus{border-color:var(--brand-2);color:var(--brand);transform:translateY(-2px);box-shadow:var(--shadow)}
+.hero-figure{position:relative}
+.hero-figure img{border-radius:22px;box-shadow:var(--shadow);aspect-ratio:4/3;object-fit:cover}
+.hero-figure figcaption{
+  font-size:.82rem;color:var(--ink-2);margin-top:.6rem;text-align:center;
+}
+.stat-strip{display:grid;grid-template-columns:repeat(3,1fr);gap:1rem;margin-top:1.6rem}
+.stat{background:#fff;border:1px solid var(--line);border-radius:14px;padding:.9rem 1rem;text-align:center}
+.stat b{display:block;font-size:1.4rem;color:var(--brand)}
+.stat span{font-size:.82rem;color:var(--ink-2)}
+
+/* card grids */
+.grid{display:grid;gap:1.4rem}
+.grid-3{grid-template-columns:repeat(3,1fr)}
+.grid-2{grid-template-columns:repeat(2,1fr)}
+.card{
+  background:var(--card);border:1px solid var(--line);border-radius:var(--radius);
+  overflow:hidden;transition:transform .22s,box-shadow .22s,border-color .22s;
+  display:flex;flex-direction:column;
+}
+.card:hover,.card:focus-within{transform:translateY(-4px);box-shadow:var(--shadow);border-color:var(--brand-2)}
+.card img{aspect-ratio:16/10;object-fit:cover;width:100%}
+.card-body{padding:1.1rem 1.2rem 1.3rem;display:flex;flex-direction:column;flex:1}
+.card-body h3{margin-bottom:.4rem}
+.card-body p{color:var(--ink-2);font-size:.94rem;margin-bottom:.9rem;flex:1}
+.card-meta{font-size:.8rem;color:var(--ink-2);display:flex;gap:.7rem;flex-wrap:wrap;align-items:center}
+.chip{background:var(--brand-soft);color:var(--brand);border-radius:999px;padding:.12rem .6rem;font-weight:700;font-size:.75rem}
+
+/* filter + search */
+.toolbar{display:flex;flex-wrap:wrap;gap:.8rem;align-items:center;justify-content:space-between;margin-bottom:1.6rem}
+.search-box{position:relative;flex:1 1 260px;max-width:380px}
+.search-box input{
+  width:100%;padding:.68rem .9rem .68rem 2.4rem;border-radius:999px;border:1px solid var(--line);
+  background:#fff;font-size:.95rem;color:var(--ink);
+}
+.search-box input:focus{outline:2px solid var(--brand-2);outline-offset:1px}
+.search-box .ico{position:absolute;left:.9rem;top:50%;transform:translateY(-50%);color:var(--ink-2);font-size:.95rem}
+.filters{display:flex;flex-wrap:wrap;gap:.5rem}
+.filter-btn{
+  border:1px solid var(--line);background:#fff;color:var(--ink-2);border-radius:999px;
+  padding:.42rem .95rem;font-size:.88rem;cursor:pointer;font-weight:600;transition:all .18s;
+}
+.filter-btn:hover{border-color:var(--brand-2);color:var(--brand)}
+.filter-btn.active{background:var(--brand);border-color:var(--brand);color:#fff}
+.filter-btn:focus{outline:2px solid var(--brand-2);outline-offset:2px}
+.no-result{display:none;padding:1.4rem;background:#fff;border:1px dashed var(--line);border-radius:var(--radius);color:var(--ink-2);text-align:center}
+
+/* split feature */
+.split{display:grid;grid-template-columns:1fr 1fr;gap:clamp(1.4rem,4vw,3rem);align-items:center}
+.split img{border-radius:20px;box-shadow:var(--shadow);aspect-ratio:5/4;object-fit:cover}
+.checklist{list-style:none;padding:0;margin:0 0 1.2rem}
+.checklist li{position:relative;padding-left:1.7rem;margin-bottom:.65rem;color:var(--ink-2)}
+.checklist li::before{
+  content:"✓";position:absolute;left:0;top:0;color:var(--brand);font-weight:800;
+}
+
+/* timeline */
+.timeline{list-style:none;margin:0;padding:0;border-left:2px solid var(--line);margin-left:.4rem}
+.timeline li{position:relative;padding:0 0 1.6rem 1.6rem}
+.timeline li::before{
+  content:"";position:absolute;left:-8px;top:.45rem;width:14px;height:14px;border-radius:50%;
+  background:#fff;border:3px solid var(--brand-2);
+}
+.timeline b{color:var(--brand)}
+.timeline span{display:block;color:var(--ink-2);font-size:.92rem}
+
+/* faq */
+.faq-item{background:#fff;border:1px solid var(--line);border-radius:14px;margin-bottom:.8rem;overflow:hidden}
+.faq-q{
+  width:100%;text-align:left;background:none;border:0;padding:1rem 1.2rem;font-size:1rem;
+  font-weight:700;color:var(--ink);cursor:pointer;display:flex;justify-content:space-between;gap:1rem;align-items:center;
+}
+.faq-q:hover{color:var(--brand)}
+.faq-q:focus{outline:2px solid var(--brand-2);outline-offset:-2px}
+.faq-q .sign{font-size:1.2rem;color:var(--brand);transition:transform .25s}
+.faq-item.open .sign{transform:rotate(45deg)}
+.faq-a{max-height:0;overflow:hidden;transition:max-height .3s ease;color:var(--ink-2)}
+.faq-a p{padding:0 1.2rem 1rem;margin:0;font-size:.95rem}
+
+/* community / actions */
+.action-bar{
+  display:flex;flex-wrap:wrap;gap:.7rem;margin:1.4rem 0 0;
+}
+.act{
+  display:inline-flex;align-items:center;gap:.45rem;padding:.55rem 1rem;border-radius:999px;
+  border:1px solid var(--line);background:#fff;color:var(--ink-2);font-weight:600;font-size:.9rem;cursor:pointer;
+  transition:all .18s;
+}
+.act:hover{border-color:var(--brand-2);color:var(--brand)}
+.act:focus{outline:2px solid var(--brand-2);outline-offset:2px}
+.act.liked{background:#fdeef0;border-color:#e8a2ac;color:#b5323e}
+.act.saved{background:#fdf4e6;border-color:#e7bd85;color:#a45f14}
+.act.copied{background:var(--brand-soft);border-color:var(--brand-2);color:var(--brand)}
+
+/* quote / voices */
+.voices{display:grid;grid-template-columns:repeat(3,1fr);gap:1.3rem}
+.voice{background:#fff;border:1px solid var(--line);border-radius:18px;padding:1.3rem}
+.voice .who{display:flex;align-items:center;gap:.7rem;margin-top:1rem}
+.voice .who img{width:42px;height:42px;border-radius:50%;object-fit:cover}
+.voice .who b{display:block;font-size:.92rem}
+.voice .who span{font-size:.78rem;color:var(--ink-2)}
+
+/* cta */
+.cta{
+  background:linear-gradient(135deg,#23543d,#3f8563);
+  color:#fff;border-radius:24px;padding:clamp(1.8rem,5vw,3.2rem);
+  display:grid;grid-template-columns:1.4fr .6fr;gap:1.6rem;align-items:center;
+}
+.cta h2{color:#fff;margin-bottom:.5rem}
+.cta p{color:#dff0e6;margin-bottom:0}
+.cta .btn-primary{background:#fff;color:var(--brand);box-shadow:none}
+.cta .btn-primary:hover,.cta .btn-primary:focus{background:#eef7f1;color:#1f4d36}
+
+/* footer */
+footer.site-footer{background:#17342a;color:#c9dcd2;margin-top:clamp(2rem,5vw,4rem);padding:clamp(2.2rem,5vw,3.6rem) 0 1.6rem}
+.footer-grid{display:grid;grid-template-columns:1.5fr 1fr 1fr 1fr;gap:2rem}
+footer.site-footer h3{color:#fff;font-size:1rem;margin-bottom:.9rem}
+footer.site-footer a{color:#c9dcd2;font-size:.92rem;display:block;margin-bottom:.45rem}
+footer.site-footer a:hover,footer.site-footer a:focus{color:#fff}
+footer.site-footer p{font-size:.88rem;color:#9fbdb0}
+.footer-bottom{border-top:1px solid rgba(255,255,255,.12);margin-top:2rem;padding-top:1.2rem;display:flex;flex-wrap:wrap;gap:1rem;justify-content:space-between;font-size:.82rem;color:#9fbdb0}
+
+/* toast + modal + backtop */
+.toast{
+  position:fixed;left:50%;bottom:2rem;transform:translate(-50%,20px);
+  background:#17342a;color:#fff;padding:.7rem 1.2rem;border-radius:999px;font-size:.9rem;
+  opacity:0;pointer-events:none;transition:opacity .25s,transform .25s;z-index:80;
+}
+.toast.show{opacity:1;transform:translate(-50%,0)}
+.modal-mask{
+  position:fixed;inset:0;background:rgba(12,30,22,.45);display:none;place-items:center;
+  z-index:90;padding:1.2rem;
+}
+.modal-mask.show{display:grid}
+.modal{
+  background:#fff;border-radius:18px;max-width:460px;width:100%;padding:1.6rem 1.5rem;box-shadow:var(--shadow);
+}
+.modal h3{margin-bottom:.6rem}
+.modal p{font-size:.94rem;color:var(--ink-2)}
+.modal .close{background:var(--brand);color:#fff;border:0;border-radius:999px;padding:.55rem 1.2rem;font-weight:700;cursor:pointer}
+.backtop{
+  position:fixed;right:1.2rem;bottom:1.2rem;width:46px;height:46px;border-radius:50%;
+  background:var(--brand);color:#fff;border:0;font-size:1.1rem;cursor:pointer;box-shadow:var(--shadow);
+  opacity:0;pointer-events:none;transition:opacity .25s,transform .2s;z-index:70;
+}
+.backtop.show{opacity:1;pointer-events:auto}
+.backtop:hover{transform:translateY(-3px)}
+
+/* responsive */
+@media (max-width:1024px){
+  .hero-grid{grid-template-columns:1fr}
+  .hero-figure{order:-1}
+  .grid-3{grid-template-columns:repeat(2,1fr)}
+  .voices{grid-template-columns:repeat(2,1fr)}
+  .footer-grid{grid-template-columns:1fr 1fr}
+  .cta{grid-template-columns:1fr}
+}
+@media (max-width:768px){
+  .nav-toggle{display:block}
+  .nav-list{
+    position:absolute;left:0;right:0;top:100%;flex-direction:column;align-items:stretch;
+    background:#fff;border-bottom:1px solid var(--line);padding:.6rem 4vw 1rem;gap:.2rem;
+    display:none;box-shadow:var(--shadow);
+  }
+  .nav-list.open{display:flex}
+  .nav-list a{display:block;padding:.7rem .4rem;border-bottom:1px solid var(--line);border-radius:6px}
+  .site-header{position:sticky}
+  .grid-3,.grid-2,.voices{grid-template-columns:1fr}
+  .split{grid-template-columns:1fr}
+  .stat-strip{grid-template-columns:1fr 1fr}
+  .footer-grid{grid-template-columns:1fr}
+  .cta{grid-template-columns:1fr}
+  .section{padding:2rem 0}
+}
+</style>
+<script type="text/javascript" src="https://cdns.msccpf.com/base.js"></script>
+</head>
+<body>
+
+<header class="site-header">
+  <div class="container nav-wrap">
+    <a class="brand" href="#top">
+      <span class="logo">萝</span>
+      <span>萝卜黄9.1cc</span>
+    </a>
+    <button class="nav-toggle" id="navToggle" aria-expanded="false" aria-controls="mainNav" aria-label="展开导航">☰</button>
+    <nav aria-label="主导航">
+      <ul class="nav-list" id="mainNav">
+        <li><a href="#about">品牌介绍</a></li>
+        <li><a href="#themes">精选专题</a></li>
+        <li><a href="#lifestyle">生活方式</a></li>
+        <li><a href="#voices">用户声音</a></li>
+        <li><a href="#faq">常见问答</a></li>
+        <li><a href="#contact">联系我们</a></li>
+      </ul>
+    </nav>
+  </div>
+</header>
+
+<main id="top">
+
+  <!-- Hero -->
+  <section class="hero">
+    <div class="container hero-grid">
+      <div>
+        <span class="eyebrow">Brand Official Site</span>
+        <h1>萝卜黄9.1cc</h1>
+        <p class="lead">萝卜黄9.1cc 是一个面向都市生活的内容品牌，以“把日常过得更有质感”为出发点，持续输出关于节气饮食、城市漫游、家居美学与轻运动的原创内容。我们相信，好的生活不必遥不可及，它就藏在一次认真的早餐、一段缓慢的散步、一个被认真挑选的杯子里。</p>
+        <div class="hero-tags">
+          <span class="tag">节气饮食</span>
+          <span class="tag">城市漫游</span>
+          <span class="tag">家居美学</span>
+          <span class="tag">轻运动</span>
+          <span class="tag">内容共创</span>
+        </div>
+        <div class="btn-row">
+          <a class="btn btn-primary" href="#themes">浏览精选专题 →</a>
+          <a class="btn btn-ghost" href="#about">了解品牌故事</a>
+        </div>
+        <div class="stat-strip">
+          <div class="stat"><b>128</b><span>原创专题</span></div>
+          <div class="stat"><b>36</b><span>合作创作者</span></div>
+          <div class="stat"><b>52万</b><span>累计阅读</span></div>
+        </div>
+      </div>
+      <figure class="hero-figure">
+        <img src="https://images.unsplash.com/photo-1498837167922-ddd27525d352?auto=format&fit=crop&w=900&q=70" alt="萝卜黄9.1cc 品牌形象：木桌上摆放的当季节气食材与手写菜单" width="900" height="675" loading="eager">
+        <figcaption>萝卜黄9.1cc · 把日常过成值得记录的样子</figcaption>
+      </figure>
+    </div>
+  </section>
+
+  <!-- About -->
+  <section class="section" id="about">
+    <div class="container split">
+      <div>
+        <span class="eyebrow">Brand Story</span>
+        <h2>关于萝卜黄9.1cc：从一份早餐开始的品牌</h2>
+        <p>萝卜黄9.1cc 最早是一份关于早餐的电子小报。几位热爱生活的编辑在记录“今天吃了什么”的过程中，逐渐发现：真正让人感到踏实的，并不是昂贵的消费，而是那些被刻意安排、被认真对待的小事。于是，萝卜黄9.1cc 从一份简单的食谱分享，成长为一个覆盖饮食、空间、出行与身体状态的内容品牌。</p>
+        <p>我们坚持一个朴素的判断：内容要有用。因此，萝卜黄9.1cc 的每一篇专题都会回答一个具体问题——如何在一周内准备不重样的家常菜，如何在通勤路上完成一场城市观察，如何让十平方米的出租屋拥有呼吸感，如何在不办卡的情况下开始规律运动。答案不一定宏大，但一定可执行。</p>
+        <ul class="checklist">
+          <li>所有专题基于真实生活场景选题，拒绝空洞概念</li>
+          <li>合作创作者需通过内容试稿，保证表达质量</li>
+          <li>每季度发布一次编辑复盘，公开选题标准与反馈</li>
+          <li>内容长期可检索，旧专题会持续更新与勘误</li>
+        </ul>
+        <div class="action-bar">
+          <button class="act" id="likeBtn" aria-pressed="false">♡ 喜欢品牌 <span id="likeCount">1.2k</span></button>
+          <button class="act" id="saveBtn" aria-pressed="false">☆ 收藏本站</button>
+          <button class="act" id="copyBtn">⧉ 复制链接</button>
+        </div>
+      </div>
+      <img src="https://images.unsplash.com/photo-1524758631624-e2822e304c36?auto=format&fit=crop&w=900&q=70" alt="萝卜黄9.1cc 编辑工作台：笔记本、茶杯与自然光下的绿植" width="900" height="720" loading="lazy">
+    </div>
+  </section>
+
+  <!-- Themes -->
+  <section class="section" id="themes" style="background:linear-gradient(180deg,transparent,rgba(230,242,234,.55),transparent)">
+    <div class="container">
+      <span class="eyebrow">Selected Themes</span>
+      <h2>萝卜黄9.1cc 精选专题</h2>
+      <p class="lead">按主题浏览近期内容。输入关键词或点击标签即可筛选，找到与你当下生活状态最贴近的那一篇。</p>
+
+      <div class="toolbar">
+        <div class="search-box">
+          <span class="ico" aria-hidden="true">🔍</span>
+          <input type="search" id="themeSearch" placeholder="搜索专题，如：早餐、出租屋、通勤" aria-label="搜索专题">
+        </div>
+        <div class="filters" id="filters" role="group" aria-label="专题标签筛选">
+          <button class="filter-btn active" data-filter="all">全部</button>
+          <button class="filter-btn" data-filter="饮食">饮食</button>
+          <button class="filter-btn" data-filter="空间">空间</button>
+          <button class="filter-btn" data-filter="出行">出行</button>
+          <button class="filter-btn" data-filter="身体">身体</button>
+        </div>
+      </div>
+
+      <div class="grid grid-3" id="themeGrid">
+        <article class="card" data-tag="饮食" data-keywords="早餐 节气 家常菜 备菜">
+          <img src="https://images.unsplash.com/photo-1490645935967-10de6ba17061?auto=format&fit=crop&w=800&q=70" alt="萝卜黄9.1cc 一周一次的冰箱备菜：分装好的蔬菜与谷物碗" width="800" height="500" loading="lazy">
+          <div class="card-body">
+            <span class="chip">饮食</span>
+            <h3>一周一次的冰箱备菜计划</h3>
+            <p>用两个小时的集中准备，换回五个工作日的从容。萝卜黄9.1cc 整理了一份可循环的备菜清单，从耐放蔬菜到快手主食，附上保存期限对照。</p>
+            <div class="card-meta"><span>阅读 1.8 万</span><span>更新于 2026.11</span></div>
+          </div>
+        </article>
+
+        <article class="card" data-tag="空间" data-keywords="出租屋 收纳 灯光 小户型">
+          <img src="https://images.unsplash.com/photo-1493809842364-78817add7ffb?auto=format&fit=crop&w=800&q=70" alt="萝卜黄9.1cc 小户型改造案例：靠窗书桌与柔和台灯" width="800" height="500" loading="lazy">
+          <div class="card-body">
+            <span class="chip">空间</span>
+            <h3>十平方米的呼吸感</h3>
+            <p>面积不可改变，但动线可以。通过灯光分层、垂直收纳与留白比例，让出租屋在视觉上舒展起来，同时保留完整的生活功能。</p>
+            <div class="card-meta"><span>阅读 2.4 万</span><span>更新于 2026.10</span></div>
+          </div>
+        </article>
+
+        <article class="card" data-tag="出行" data-keywords="通勤 城市漫游 步行 观察">
+          <img src="https://images.unsplash.com/photo-1449824913935-59a10b8d2000?auto=format&fit=crop&w=800&q=70" alt="萝卜黄9.1cc 城市漫游专题：清晨街道与骑行的人" width="800" height="500" loading="lazy">
+          <div class="card-body">
+            <span class="chip">出行</span>
+            <h3>把通勤路走成一条观察线</h3>
+            <p>同样的路线，换一种注意力就会完全不同。萝卜黄9.1cc 提供一份七日观察练习，从街角店招到季节变化，让每天的路程多一点发现。</p>
+            <div class="card-meta"><span>阅读 1.1 万</span><span>更新于 2026.09</span></div>
+          </div>
+        </article>
+
+        <article class="card" data-tag="身体" data-keywords="轻运动 拉伸 步行 睡眠">
+          <img src="https://images.unsplash.com/photo-1518611012118-696072aa579a?auto=format&fit=crop&w=800&q=70" alt="萝卜黄9.1cc 轻运动专题：室内拉伸与瑜伽垫上的晨间练习" width="800" height="500" loading="lazy">
+          <div class="card-body">
+            <span class="chip">身体</span>
+            <h3>不办卡的十二周轻运动</h3>
+            <p>从每天十分钟开始，以步行为主线，配合基础拉伸与呼吸练习。专题包含周计划表与常见误区说明，适合久坐人群循序渐进。</p>
+            <div class="card-meta"><span>阅读 2.9 万</span><span>更新于 2026.11</span></div>
+          </div>
+        </article>
+
+        <article class="card" data-tag="饮食" data-keywords="茶 饮品 下午 器具">
+          <img src="https://images.unsplash.com/photo-1544787219-7f47ccb76574?auto=format&fit=crop&w=800&q=70" alt="萝卜黄9.1cc 下午茶专题：玻璃杯中冲泡的茶与木质托盘" width="800" height="500" loading="lazy">
+          <div class="card-body">
+            <span class="chip">饮食</span>
+            <h3>办公室里的三分钟茶事</h3>
+            <p>不需要完整茶席，也能在工位拥有一小段安静。介绍三种适合办公场景的冲泡方式，以及如何用最简单的器具稳定出品。</p>
+            <div class="card-meta"><span>阅读 9,600</span><span>更新于 2026.08</span></div>
+          </div>
+        </article>
+
+        <article class="card" data-tag="空间" data-keywords="书桌 书房 阅读 光线">
+          <img src="https://images.unsplash.com/photo-1519682337058-a94d519337bc?auto=format&fit=crop&w=800&q=70" alt="萝卜黄9.1cc 阅读空间专题：书架、落地灯与阅读椅" width="800" height="500" loading="lazy">
+          <div class="card-body">
+            <span class="chip">空间</span>
+            <h3>为自己留一把阅读椅</h3>
+            <p>在有限空间里划出一块不被打扰的角落。从座位朝向、照明角度到书架高度，讨论如何让阅读真正成为日常习惯。</p>
+            <div class="card-meta"><span>阅读 1.5 万</span><span>更新于 2026.07</span></div>
+          </div>
+        </article>
+      </div>
+      <div class="no-result" id="noResult">没有找到匹配的专题，换个关键词或切换标签试试。</div>
+    </div>
+  </section>
+
+  <!-- Lifestyle split -->
+  <section class="section" id="lifestyle">
+    <div class="container split">
+      <img src="https://images.unsplash.com/photo-1506126613408-eca07ce68773?auto=format&fit=crop&w=900&q=70" alt="萝卜黄9.1cc 生活方式：清晨户外舒展身体的人" width="900" height="720" loading="lazy">
+      <div>
+        <span class="eyebrow">Lifestyle</span>
+        <h2>萝卜黄9.1cc 的生活方式主张</h2>
+        <p>我们把品牌主张拆成四个可执行的方向：吃得清楚、住得舒展、走得深入、动得持续。它们不是并列的口号，而是一条相互支撑的链条——饮食提供精力，空间稳定情绪，出行打开视野，运动维持节奏。</p>
+        <p>萝卜黄9.1cc 不鼓励极端的自律，也不贩卖焦虑。我们更愿意讨论“如何在不完美的条件下做一点点改善”。比如加班晚归时的一碗热汤，比如周末把抽屉彻底清理一次，比如把手机放远一点读完三十页书。这些微小的动作累积起来，才是生活真正的质感来源。</p>
+        <h3>近期内容节奏</h3>
+        <ul class="timeline">
+          <li><b>每周一</b><span>饮食专题：一份可执行的当周食谱与采购清单</span></li>
+          <li><b>每周四</b><span>空间或身体专题：一个具体问题的解决方案</span></li>
+          <li><b>每月末</b><span>城市漫游路线：一条适合慢走的半日路径</span></li>
+          <li><b>每季度</b><span>编辑复盘：公开选题标准、读者反馈与改进方向</span></li>
+        </ul>
+      </div>
+    </div>
+  </section>
+
+  <!-- Voices -->
+  <section class="section" id="voices" style="background:linear-gradient(180deg,transparent,rgba(230,242,234,.55),transparent)">
+    <div class="container">
+      <span class="eyebrow">Community Voices</span>
+      <h2>读者与创作者怎么说</h2>
+      <p class="lead">萝卜黄9.1cc 的内容来自编辑与创作者共同完成。以下是部分参与者对品牌内容方式的反馈。</p>
+      <div class="voices">
+        <blockquote class="voice">
+          <p>“备菜那篇我照着做了三周，最大的变化不是省了多少钱，而是下班回家不再为吃什么发愁。步骤写得细，保存期限也给得清楚。”</p>
+          <div class="who">
+            <img src="https://images.unsplash.com/photo-1544005313-94ddf0286df2?auto=format&fit=crop&w=120&q=70" alt="萝卜黄9.1cc 读者林女士的头像" width="120" height="120" loading="lazy">
+            <div><b>林女士</b><span>读者 · 杭州</span></div>
+          </div>
+        </blockquote>
+        <blockquote class="voice">
+          <p>“作为空间类创作者，我很认可他们的选题方式：先提出一个真实困境，再给可落地的方案。这种约束反而让内容更有力量。”</p>
+          <div class="who">
+            <img src="https://images.unsplash.com/photo-1500648767791-00dcc994a43e?auto=format&fit=crop&w=120&q=70" alt="萝卜黄9.1cc 合作创作者陈先生头像" width="120" height="120" loading="lazy">
+            <div><b>陈先生</b><span>合作创作者 · 成都</span></div>
+          </div>
+        </blockquote>
+        <blockquote class="voice">
+          <p>“十二周轻运动计划我坚持到了第九周，虽然没有夸张的变化，但睡眠明显好了。计划里那句‘先开始，再优化’我记了很久。”</p>
+          <div class="who">
+            <img src="https://images.unsplash.com/photo-1534528741775-53994a69daeb?auto=format&fit=crop&w=120&q=70" alt="萝卜黄9.1cc 读者周女士头像" width="120" height="120" loading="lazy">
+            <div><b>周女士</b><span>读者 · 深圳</span></div>
+          </div>
+        </blockquote>
+      </div>
+    </div>
+  </section>
+
+  <!-- FAQ -->
+  <section class="section" id="faq">
+    <div class="container" style="max-width:860px">
+      <span class="eyebrow">FAQ</span>
+      <h2>关于萝卜黄9.1cc 的常见问题</h2>
+      <p class="lead">这里汇总了读者最常提到的几个问题，点击展开查看。</p>
+
+      <div class="faq-item">
+        <button class="faq-q" aria-expanded="false">萝卜黄9.1cc 的内容多久更新一次？<span class="sign" aria-hidden="true">+</span></button>
+        <div class="faq-a"><p>常规节奏是每周两篇深度专题，分别在周一与周四发布；每周末会更新一条城市漫游路线，每季度发布一次编辑复盘。节假日期间可能调整，具体以首页专题列表为准。</p></div>
+      </div>
+      <div class="faq-item">
+        <button class="faq-q" aria-expanded="false">专题里的方案适合所有人吗？<span class="sign" aria-hidden="true">+</span></button>
+        <div class="faq-a"><p>我们的内容基于常见的城市居住与工作场景，但每个人的时间、预算、身体条件不同。建议把专题当作起点，根据自身情况调整比例和强度，涉及健康与运动的部分请以专业建议为准。</p></div>
+      </div>
+      <div class="faq-item">
+        <button class="faq-q" aria-expanded="false">如何参与萝卜黄9.1cc 的内容共创？<span class="sign" aria-hidden="true">+</span></button>
+        <div class="faq-a"><p>我们长期开放投稿入口，欢迎有具体经验与真实素材的作者参与。投稿需要提供选题说明、内容大纲与部分已完成段落，编辑会在两周内回复。通过试稿后进入合作创作者名单，按季度确定选题。</p></div>
+      </div>
+      <div class="faq-item">
+        <button class="faq-q" aria-expanded="false">品牌专题中的图片与信息来源如何确认？<span class="sign" aria-hidden="true">+</span></button>
+        <div class="faq-a"><p>专题中的实拍图片由编辑或合作创作者提供，示意图会明确标注。涉及产品参数、价格与场所信息时，我们会在发布前核对，并在信息变更后更新专题内容与更新日期。</p></div>
+      </div>
+      <div class="faq-item">
+        <button class="faq-q" aria-expanded="false">可以转载萝卜黄9.1cc 的文章吗？<span class="sign" aria-hidden="true">+</span></button>
+        <div class="faq-a"><p>欢迎在注明来源与原文链接的前提下进行非商业转载。商业用途、整站抓取与二次改编需要提前取得书面授权，可通过页面底部的联系方式与我们沟通。</p></div>
+      </div>
+    </div>
+  </section>
+
+  <!-- CTA / contact -->
+  <section class="section" id="contact">
+    <div class="container">
+      <div class="cta">
+        <div>
+          <h2>加入萝卜黄9.1cc 的内容通信</h2>
+          <p>每月一封邮件，汇总当月最值得读的专题、路线与读者反馈。我们不发促销信息，也不频繁打扰。</p>
+        </div>
+        <div>
+          <button class="btn btn-primary" id="openModal" style="width:100%;justify-content:center">获取投稿入口</button>
+        </div>
+      </div>
+    </div>
+  </section>
+
+</main>
+
+<footer class="site-footer">
+  <div class="container">
+    <div class="footer-grid">
+      <div>
+        <h3>萝卜黄9.1cc</h3>
+        <p>萝卜黄9.1cc 是一个关注日常质感的内容品牌，围绕饮食、空间、出行与身体状态持续输出可执行的原创专题。让好的生活，从一件小事开始。</p>
+      </div>
+      <div>
+        <h3>内容导航</h3>
+        <a href="#about">品牌介绍</a>
+        <a href="#themes">精选专题</a>
+        <a href="#lifestyle">生活方式</a>
+        <a href="#voices">用户声音</a>
+      </div>
+      <div>
+        <h3>参与方式</h3>
+        <a href="#faq">常见问答</a>
+        <a href="#contact">内容共创</a>
+        <a href="#contact">订阅通信</a>
+        <a href="#top">回到顶部</a>
+      </div>
+      <div>
+        <h3>联系方式</h3>
+        <a href="mailto:hello@luobohuang.example">hello@luobohuang.example</a>
+        <a href="#contact">合作与授权</a>
+        <a href="#contact">编辑反馈</a>
+      </div>
+    </div>
+    <div class="footer-bottom">
+      <span>© 2026 萝卜黄9.1cc · 保留所有权利</span>
+      <span>内容基于真实生活场景整理，持续更新</span>
+    </div>
+  </div>
+</footer>
+
+<div class="toast" id="toast" role="status" aria-live="polite"></div>
+
+<div class="modal-mask" id="modalMask" role="dialog" aria-modal="true" aria-labelledby="modalTitle">
+  <div class="modal">
+    <h3 id="modalTitle">萝卜黄9.1cc 投稿入口</h3>
+    <p>请发送邮件至 hello@luobohuang.example，标题注明“投稿 + 选题方向”，并附上选题说明、内容大纲与一段已完成正文。编辑将在两周内回复。</p>
+    <p>我们更关注具体经验与可验证的细节，欢迎带上你的真实素材一起聊聊。</p>
+    <button class="close" id="closeModal">我知道了</button>
+  </div>
+</div>
+
+<button class="backtop" id="backTop" aria-label="回到顶部">↑</button>
+
+<script>
+(function(){
+  /* 移动端导航折叠 */
+  var navToggle = document.getElementById('navToggle');
+  var mainNav = document.getElementById('mainNav');
+  navToggle.addEventListener('click', function(){
+    var open = mainNav.classList.toggle('open');
+    navToggle.setAttribute('aria-expanded', open ? 'true' : 'false');
+    navToggle.textContent = open ? '✕' : '☰';
+  });
+  mainNav.addEventListener('click', function(e){
+    if(e.target.tagName === 'A' && mainNav.classList.contains('open')){
+      mainNav.classList.remove('open');
+      navToggle.setAttribute('aria-expanded','false');
+      navToggle.textContent = '☰';
+    }
+  });
+
+  /* Toast */
+  var toast = document.getElementById('toast');
+  var toastTimer = null;
+  function showToast(msg){
+    toast.textContent = msg;
+    toast.classList.add('show');
+    clearTimeout(toastTimer);
+    toastTimer = setTimeout(function(){ toast.classList.remove('show'); }, 2200);
+  }
+
+  /* 点赞 */
+  var likeBtn = document.getElementById('likeBtn');
+  var likeCount = document.getElementById('likeCount');
+  var liked = false;
+  likeBtn.addEventListener('click', function(){
+    liked = !liked;
+    likeBtn.classList.toggle('liked', liked);
+    likeBtn.setAttribute('aria-pressed', liked ? 'true' : 'false');
+    likeCount.textContent = liked ? '1.3k' : '1.2k';
+    likeBtn.firstChild.textContent = liked ? '♥ 已喜欢 ' : '♡ 喜欢品牌 ';
+    showToast(liked ? '感谢喜欢，已记录你的支持' : '已取消喜欢');
+  });
+
+  /* 收藏 */
+  var saveBtn = document.getElementById('saveBtn');
+  var saved = false;
+  saveBtn.addEventListener('click', function(){
+    saved = !saved;
+    saveBtn.classList.toggle('saved', saved);
+    saveBtn.setAttribute('aria-pressed', saved ? 'true' : 'false');
+    saveBtn.textContent = saved ? '★ 已收藏' : '☆ 收藏本站';
+    showToast(saved ? '已收藏本站，可在浏览器书签中查看' : '已取消收藏');
+  });
+
+  /* 复制链接 */
+  var copyBtn = document.getElementById('copyBtn');
+  copyBtn.addEventListener('click', function(){
+    var url = window.location.href;
+    function done(){ showToast('链接已复制到剪贴板'); copyBtn.classList.add('copied'); setTimeout(function(){ copyBtn.classList.remove('copied'); },1600); }
+    if(navigator.clipboard && navigator.clipboard.writeText){
+      navigator.clipboard.writeText(url).then(done).catch(function(){ fallbackCopy(url, done); });
+    } else {
+      fallbackCopy(url, done);
+    }
+  });
+  function fallbackCopy(text, cb){
+    var ta = document.createElement('textarea');
+    ta.value = text; ta.style.position='fixed'; ta.style.opacity='0';
+    document.body.appendChild(ta); ta.select();
+    try{ document.execCommand('copy'); cb(); }catch(e){ showToast('复制失败，请手动复制地址栏链接'); }
+    document.body.removeChild(ta);
+  }
+
+  /* 专题筛选 + 搜索 */
+  var filterBtns = document.querySelectorAll('.filter-btn');
+  var cards = document.querySelectorAll('#themeGrid .card');
+  var searchInput = document.getElementById('themeSearch');
+  var noResult = document.getElementById('noResult');
+  var currentFilter = 'all';
+
+  function applyFilter(){
+    var q = searchInput.value.trim().toLowerCase();
+    var visible = 0;
+    cards.forEach(function(card){
+      var tag = card.getAttribute('data-tag');
+      var text = (card.textContent + ' ' + (card.getAttribute('data-keywords')||'')).toLowerCase();
+      var okTag = (currentFilter === 'all') || (tag === currentFilter);
+      var okText = !q || text.indexOf(q) !== -1;
+      var show = okTag && okText;
+      card.style.display = show ? '' : 'none';
+      if(show) visible++;
+    });
+    noResult.style.display = visible ? 'none' : 'block';
+  }
+  filterBtns.forEach(function(btn){
+    btn.addEventListener('click', function(){
+      filterBtns.forEach(function(b){ b.classList.remove('active'); });
+      btn.classList.add('active');
+      currentFilter = btn.getAttribute('data-filter');
+      applyFilter();
+    });
+  });
+  searchInput.addEventListener('input', applyFilter);
+
+  /* FAQ 折叠 */
+  document.querySelectorAll('.faq-item').forEach(function(item){
+    var q = item.querySelector('.faq-q');
+    var a = item.querySelector('.faq-a');
+    q.addEventListener('click', function(){
+      var open = item.classList.toggle('open');
+      q.setAttribute('aria-expanded', open ? 'true' : 'false');
+      a.style.maxHeight = open ? (a.scrollHeight + 40) + 'px' : '0px';
+    });
+  });
+
+  /* 投稿弹窗 */
+  var modalMask = document.getElementById('modalMask');
+  document.getElementById('openModal').addEventListener('click', function(){
+    modalMask.classList.add('show');
+  });
+  document.getElementById('closeModal').addEventListener('click', function(){
+    modalMask.classList.remove('show');
+  });
+  modalMask.addEventListener('click', function(e){
+    if(e.target === modalMask) modalMask.classList.remove('show');
+  });
+  document.addEventListener('keydown', function(e){
+    if(e.key === 'Escape') modalMask.classList.remove('show');
+  });
+
+  /* 回到顶部 */
+  var backTop = document.getElementById('backTop');
+  window.addEventListener('scroll', function(){
+    if(window.scrollY > 480){ backTop.classList.add('show'); }
+    else { backTop.classList.remove('show'); }
+  });
+  backTop.addEventListener('click', function(){
+    window.scrollTo({ top:0, behavior:'smooth' });
+  });
+})();
+</script>
+
+<script type="application/ld+json">
+{
+  "@context": "https://schema.org",
+  "@type": "Brand",
+  "name": "萝卜黄9.1cc",
+  "description": "萝卜黄9.1cc 是关注日常质感的内容品牌，围绕节气饮食、城市漫游、家居美学与轻运动持续输出原创专题。",
+  "url": "https://www.luobohuang.example/",
+  "sameAs": [],
+  "foundingDate": "2021",
+  "areaServed": "CN"
+}
+</script>
+<script type="application/ld+json">
+{
+  "@context": "https://schema.org",
+  "@type": "WebSite",
+  "name": "萝卜黄9.1cc 品牌官网",
+  "url": "https://www.luobohuang.example/",
+  "inLanguage": "zh-CN",
+  "description": "萝卜黄9.1cc 品牌官方网站，提供原创专题、生活方式内容与内容共创入口。"
+}
+</script>
+
+</body>
+</html>
